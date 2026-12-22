@@ -7,6 +7,6 @@
 - Plywood and panel shifting
 - GST invoice for every job
 
-**Call: [94471 28611](tel:+919447128611)**
+**Call or WhatsApp: [94471 28611](tel:+919447128611)**
 
 Website: https://fayis-tn.github.io/nanomove/
